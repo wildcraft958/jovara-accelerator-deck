@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Jovara. Pitch Deck | Anthropic + AWS Agentic AI Accelerator 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Hind:wght@400;500;600&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="print.css" />
+</head>
+<body>
+<main class="deck">
+
+  <!-- SLIDE 1 | COVER -->
+  <section class="slide cover" id="s1" aria-labelledby="s1-title">
+    <div class="head">
+      <div></div>
+      <div class="eyebrow" style="color: rgba(247,244,238,0.55);">Anthropic + AWS Agentic AI Accelerator 2026</div>
+    </div>
+    <div class="hero">
+      <div style="font-size: 42pt; font-weight: 600; letter-spacing: -0.02em; line-height: 1; color: var(--canvas); margin-bottom: 2mm;">Jovara<span style="color: var(--turmeric);">.</span></div>
+      <div id="s1-title" class="eng">The agronomist that calls before the storm.</div>
+      <div class="dev">तूफ़ान से पहले फ़ोन करने वाला कृषि सलाहकार।</div>
+      <div style="font-size: 12pt; color: rgba(247,244,238,0.72); max-width: 220mm; line-height: 1.45; margin-top: 3mm;">
+        A voice-first, multilingual, proactive agentic-AI advisory for the 86% of Indian farmers on holdings under two hectares. First field season Rabi 2026 to 2027.
+      </div>
+    </div>
+    <div class="meta">
+      <div class="col">
+        <div class="k">Co-founders</div>
+        <div class="v">Animesh Raj &nbsp;·&nbsp; Devansh Gupta &nbsp;·&nbsp; Nishant Kumar</div>
+        <div class="v" style="color: rgba(247,244,238,0.55); font-size: 9.5pt;">IIT Kharagpur</div>
+      </div>
+      <div class="col">
+        <div class="k">Contact</div>
+        <div class="v">hello@jovara.in</div>
+        <div class="v" style="color: rgba(247,244,238,0.55); font-size: 10pt;">gov@jovara.in &nbsp;·&nbsp; jovara.in</div>
+      </div>
+      <div class="col">
+        <div class="k">Stage</div>
+        <div class="v">Pre-pilot, pre-incorp</div>
+        <div class="v" style="color: rgba(247,244,238,0.55); font-size: 10pt;">Bootstrapped, in grant conversations</div>
+      </div>
+      <div class="col" style="text-align: right;">
+        <div class="k">Deck</div>
+        <div class="v">01 of 09</div>
+        <div class="v" style="color: rgba(247,244,238,0.55); font-size: 10pt;">May 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 2 | PROBLEM -->
+  <section class="slide" id="s2" aria-labelledby="s2-title">
+    <header class="head">
+      <div>
+        <div class="eyebrow">01 &nbsp;·&nbsp; Problem</div>
+        <h1 id="s2-title" class="title">India's reactive farm advisory has hit its ceiling.</h1>
+        <p class="subtitle">Farmers do not dial when the question is urgent. Search boxes wait for queries that never come. The wound widens every kharif.</p>
+      </div>
+    </header>
+
+    <div class="body">
+      <div class="stats">
+        <div class="stat warn">
+          <div class="num">58 → 35 L</div>
+          <div class="lbl">Kisan Call Centre queries collapsed from 58 lakh to 35 lakh in two years (2020 to 2023).</div>
+          <div class="src">SOURCE · MoAFW, KCC data</div>
+        </div>
+        <div class="stat">
+          <div class="num">1 : 1,162</div>
+          <div class="lbl">Farmers per extension officer. Norm is 1:750. Whole-season scientific guidance is logistically impossible.</div>
+          <div class="src">SOURCE · NITI Aayog</div>
+        </div>
+        <div class="stat">
+          <div class="num">33.9 M ha</div>
+          <div class="lbl">Cropped area damaged by hydrometeorological events between 2015 and 2022.</div>
+          <div class="src">SOURCE · MoAFW annual report</div>
+        </div>
+        <div class="stat accent">
+          <div class="num">₹1.83 Lkh cr</div>
+          <div class="lbl">PMFBY insurance claims paid to date. Losses we can prevent earlier with 48 hour proactive nudges.</div>
+          <div class="src">SOURCE · PIB, Feb 2025</div>
+        </div>
+      </div>
+
+      <div class="cols-2">
+        <div class="card">
+          <div class="k">The 86% nobody serves</div>
+          <div class="v">Smallholder holdings under two hectares are 86.1% of all Indian farms. Marginal plots average 0.38 ha. Satellites miss them at sub-half-hectare resolution. 40% of these farmers are on feature phones and can never install an app.</div>
+        </div>
+        <div class="card">
+          <div class="k">The category nobody fills</div>
+          <div class="v">Every full-featured Indian advisory is reactive. Every proactive one is narrow (one pest on one crop). Nobody runs multi-crop, multi-signal, whole-season proactive advisory in 12 Indic languages. That is the empty category Jovara was built for.</div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <div class="footer">Jovara · Problem · Sources verified May 2026</div>
+      <div class="page-no">02 / 09</div>
+    </footer>
+  </section>
+
+  <!-- SLIDE 3 | SOLUTION + PRODUCT OVERVIEW -->
+  <section class="slide" id="s3" aria-labelledby="s3-title">
+    <header class="head">
+      <div>
+        <div class="eyebrow">02 &nbsp;·&nbsp; Solution &amp; Product</div>
+        <h1 id="s3-title" class="title">A whole-season agronomist, in your language, on every channel.</h1>
+        <p class="subtitle">Three layers, one mission. Voice reaches every farmer. Proactive nudges arrive before the loss event. A ground-truth sensing layer closes the gap satellites cannot.</p>
+      </div>
+    </header>
+
+    <div class="body">
+      <div class="cols-3">
+        <div class="pillar">
+          <div class="tag">Layer 1 · Reach</div>
+          <h3>Voice-first agronomist</h3>
+          <p>12 Indic languages over IVR, WhatsApp and the Jovara app. Speak in your language; get an answer in seconds.</p>
+          <ul>
+            <li>Sarvam and AI4Bharat speech backbone</li>
+            <li>Feature-phone IVR for the 40% offline</li>
+            <li>Warm transfer to KCC for novel queries</li>
+            <li>RTI-ready audit trail per advisory</li>
+          </ul>
+        </div>
+        <div class="pillar">
+          <div class="tag">Layer 2 · Initiative</div>
+          <h3>Proactive nudges</h3>
+          <p>We call you before the pest, the storm, the missed window. IMD warning paired with a 48 hour plot-specific harvest or fungicide advisory.</p>
+          <ul>
+            <li>Not a search box; a system that pushes</li>
+            <li>Targets +15 to 25% yield, range from Indian pilots</li>
+            <li>Targets minus 9% pesticide use (Saagu Baagu, 2023)</li>
+            <li>Memory of farm history across sessions</li>
+          </ul>
+        </div>
+        <div class="pillar">
+          <div class="tag">Layer 3 · Ground truth</div>
+          <h3>Spike sensing layer</h3>
+          <p>Sub-₹1,000 soil moisture, EC and temperature node. Solar-powered ESP32. Deployed at panchayat density, no satellite can match it.</p>
+          <ul>
+            <li>BOM under ₹800, no battery swaps</li>
+            <li>Sub half-hectare resolution micro climate map</li>
+            <li>Aggregated feed for Krishi-DSS</li>
+            <li>AIF + CGTMSE eligible for state procurement</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card" style="background: var(--ink); color: var(--canvas); border-color: var(--ink); padding: 4mm 6mm;">
+        <div style="display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: center;">
+          <div>
+            <div style="font-family: var(--font-mono); font-size: 8pt; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(247,244,238,0.55); margin-bottom: 1mm;">Built on Indian public infrastructure</div>
+            <div style="font-size: 10pt; line-height: 1.4; color: rgba(247,244,238,0.92);">AgriStack · ICAR PoP · IMD · KVK Network · CIBRC · AGMARKNET · Krishi-DSS · AI4Bharat · Bhuvan · Soil Health Card · e-NAM · DigiLocker</div>
+          </div>
+          <div style="text-align: right;">
+            <div style="font-family: var(--font-mono); font-size: 8pt; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(247,244,238,0.55); margin-bottom: 1mm;">DPDP 2025 compliant</div>
+            <div style="font-size: 11pt; font-weight: 600; color: var(--canvas);">12 languages · 150+ agronomy models</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <div class="footer">Jovara · Solution &amp; Product · jovara.in</div>
+      <div class="page-no">03 / 09</div>
+    </footer>
+  </section>
+
+  <!-- SLIDE 4 | WHAT MAKES IT AGENTIC -->
+  <section class="slide" id="s4" aria-labelledby="s4-title">
+    <header class="head">
+      <div>
+        <div class="eyebrow">03 &nbsp;·&nbsp; What makes it agentic</div>
+        <h1 id="s4-title" class="title">Not a chatbot. A tool-using agent with enforced safety.</h1>
+        <p class="subtitle">Claude classifies intent. Tools bind only to that intent. The loop calls live government APIs. A mandatory post-filter blocks any banned chemical before the farmer ever hears the advice.</p>
+      </div>
+    </header>
+
+    <div class="body">
+      <div class="cols-3-7">
+        <div style="display: flex; flex-direction: column; gap: 5mm;">
+          <div class="card">
+            <div class="k">Autonomy</div>
+            <div class="v">The system initiates the call. The farmer does not need to ask.</div>
+          </div>
+          <div class="card">
+            <div class="k">Tool use</div>
+            <div class="v">Live IMD, AGMARKNET, AgriStack, CIBRC, KVK and Spike telemetry. No static FAQ.</div>
+          </div>
+          <div class="card">
+            <div class="k">Memory</div>
+            <div class="v">Per-farmer farm history persists across sessions. Yellow rust in January is recalled in March.</div>
+          </div>
+          <div class="card">
+            <div class="k">Enforced safety</div>
+            <div class="v">Dual-gate CIBRC filter. If the agent skips the safety check, the system retries with explicit instructions, up to two times.</div>
+          </div>
+        </div>
+
+        <div class="diagram">
+          <svg viewBox="0 0 760 380" role="img" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+            <title>Jovara agent architecture</title>
+            <desc>Farmer voice or text input goes to a Claude intent classifier, which dynamically binds only relevant tools to an agent loop with bounded iterations. The agent calls live government tools, then every response passes through a mandatory CIBRC post filter before reaching the farmer; a dashed retry arrow returns blocked responses to the loop.</desc>
+            <defs>
+              <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+                <path d="M0,0 L10,5 L0,10 z" fill="#0B2239"/>
+              </marker>
+              <marker id="arrW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+                <path d="M0,0 L10,5 L0,10 z" fill="#C08A2E"/>
+              </marker>
+              <style>
+                .nbox { fill: #FFFFFF; stroke: #0B2239; stroke-width: 1.4; }
+                .lbl  { font-family: 'IBM Plex Sans', sans-serif; font-size: 13px; fill: #0B2239; font-weight: 600; }
+                .sub  { font-family: 'IBM Plex Mono', monospace; font-size: 9px; fill: #5C6B7A; letter-spacing: 0.06em; }
+                .edge { stroke: #0B2239; stroke-width: 1.4; fill: none; }
+                .ewarn { stroke: #C08A2E; stroke-width: 1.4; fill: none; }
+                .tool { fill: #F7F4EE; stroke: #E4DED2; }
+                .toolt { font-family: 'IBM Plex Sans', sans-serif; font-size: 11px; fill: #0B2239; font-weight: 500; }
+              </style>
+            </defs>
+
+            <!-- Tools shelf (top) -->
+            <rect class="nbox" x="20" y="20" width="720" height="100" rx="6"/>
+            <text class="sub" x="36" y="40">TOOLS BOUND DYNAMICALLY PER INTENT</text>
+            <g>
+              <rect class="tool" x="36"  y="50" width="135" height="26" rx="3"/>
+              <text class="toolt" x="103" y="67" text-anchor="middle">CIBRC registry</text>
+              <rect class="tool" x="180" y="50" width="135" height="26" rx="3"/>
+              <text class="toolt" x="247" y="67" text-anchor="middle">ICAR PoP RAG</text>
+              <rect class="tool" x="324" y="50" width="135" height="26" rx="3"/>
+              <text class="toolt" x="391" y="67" text-anchor="middle">IMD weather</text>
+              <rect class="tool" x="468" y="50" width="135" height="26" rx="3"/>
+              <text class="toolt" x="535" y="67" text-anchor="middle">AGMARKNET</text>
+              <rect class="tool" x="612" y="50" width="112" height="26" rx="3"/>
+              <text class="toolt" x="668" y="67" text-anchor="middle">KVK overlay</text>
+
+              <rect class="tool" x="36"  y="84" width="135" height="26" rx="3"/>
+              <text class="toolt" x="103" y="101" text-anchor="middle">Spike telemetry</text>
+              <rect class="tool" x="180" y="84" width="135" height="26" rx="3"/>
+              <text class="toolt" x="247" y="101" text-anchor="middle">AgriStack</text>
+              <rect class="tool" x="324" y="84" width="135" height="26" rx="3"/>
+              <text class="toolt" x="391" y="101" text-anchor="middle">KCC RAG (221K)</text>
+              <rect class="tool" x="468" y="84" width="135" height="26" rx="3"/>
+              <text class="toolt" x="535" y="101" text-anchor="middle">Farmer memory store</text>
+              <rect class="tool" x="612" y="84" width="112" height="26" rx="3"/>
+              <text class="toolt" x="668" y="101" text-anchor="middle">Krishi-DSS</text>
+            </g>
+
+            <!-- Main flow row -->
+            <rect class="nbox" x="20"  y="170" width="120" height="60" rx="6"/>
+            <text class="lbl" x="80"  y="196" text-anchor="middle">Farmer input</text>
+            <text class="sub" x="80"  y="209" text-anchor="middle">VOICE · IVR</text>
+            <text class="sub" x="80"  y="220" text-anchor="middle">APP · WA</text>
+
+            <rect class="nbox" x="180" y="170" width="160" height="60" rx="6" stroke="#2E5B3E" stroke-width="2"/>
+            <text class="lbl" x="260" y="194" text-anchor="middle">Claude classifier</text>
+            <text class="sub" x="260" y="212" text-anchor="middle">8 TOKENS · 11 INTENTS</text>
+
+            <rect class="nbox" x="380" y="170" width="170" height="60" rx="6"/>
+            <text class="lbl" x="465" y="194" text-anchor="middle">Dynamic tool binding</text>
+            <text class="sub" x="465" y="212" text-anchor="middle">ONLY RELEVANT TOOLS</text>
+
+            <rect class="nbox" x="590" y="170" width="150" height="60" rx="6"/>
+            <text class="lbl" x="665" y="194" text-anchor="middle">Agent loop</text>
+            <text class="sub" x="665" y="212" text-anchor="middle">MAX 6 ITERATIONS</text>
+
+            <!-- Bottom row -->
+            <rect class="nbox" x="380" y="290" width="170" height="60" rx="6" stroke="#C08A2E" stroke-width="2"/>
+            <text class="lbl" x="465" y="314" text-anchor="middle">CIBRC post filter</text>
+            <text class="sub" x="465" y="332" text-anchor="middle">88 BANNED CHEMICALS</text>
+
+            <rect class="nbox" x="590" y="290" width="150" height="60" rx="6"/>
+            <text class="lbl" x="665" y="314" text-anchor="middle">Sourced response</text>
+            <text class="sub" x="665" y="332" text-anchor="middle">CITES EVERY CLAIM</text>
+
+            <!-- Flow arrows -->
+            <line class="edge" x1="140" y1="200" x2="178" y2="200" marker-end="url(#arr)"/>
+            <line class="edge" x1="340" y1="200" x2="378" y2="200" marker-end="url(#arr)"/>
+            <line class="edge" x1="550" y1="200" x2="588" y2="200" marker-end="url(#arr)"/>
+
+            <!-- Agent loop calls tools (up) and tools return (down, dashed) -->
+            <line class="edge" x1="635" y1="170" x2="635" y2="122" marker-end="url(#arr)"/>
+            <text class="sub" x="608" y="148" text-anchor="end">CALL</text>
+            <line class="edge" x1="695" y1="122" x2="695" y2="168" marker-end="url(#arr)" stroke-dasharray="3 3"/>
+            <text class="sub" x="722" y="148">RESULT</text>
+
+            <!-- Loop down into post-filter -->
+            <path class="edge" d="M665 230 L665 260 L465 260 L465 288" marker-end="url(#arr)"/>
+
+            <!-- Filter to output -->
+            <line class="edge" x1="550" y1="320" x2="588" y2="320" marker-end="url(#arr)"/>
+
+            <!-- Retry arrow: post filter back up to agent loop (short hop, dashed, warn color) -->
+            <path class="ewarn" d="M550 290 L580 290 L580 250 L665 250 L665 232" marker-end="url(#arrW)" stroke-dasharray="4 3"/>
+            <text class="sub" x="600" y="246" style="fill: #C08A2E;">RETRY IF BLOCKED</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <div class="footer">Jovara · Agentic architecture · CIBRC, ICAR, IMD, AgriStack as live tools</div>
+      <div class="page-no">04 / 09</div>
+    </footer>
+  </section>
+
+  <!-- SLIDE 5 | TECH STACK + CLAUDE + AWS -->
+  <section class="slide" id="s5" aria-labelledby="s5-title">
+    <header class="head">
+      <div>
+        <div class="eyebrow">04 &nbsp;·&nbsp; Tech stack + planned use of Claude and AWS</div>
+        <h1 id="s5-title" class="title">Claude as the brain. AWS as the spine. Built for India scale.</h1>
+        <p class="subtitle">Claude already runs in production as our intent classifier. The accelerator is the catalyst to move the full agent loop to Amazon Bedrock and run Rabi 2026 to 2027 entirely on AWS.</p>
+      </div>
+    </header>
+
+    <div class="body">
+      <div class="cols-2">
+        <div class="stack-grid" role="img" aria-label="Jovara stack mapped to Claude and AWS services">
+          <div class="stack-header">
+            <div class="t">Jovara on Claude + AWS</div>
+            <div class="s">Capability layer → service</div>
+          </div>
+          <div class="stack-cells">
+            <div class="cell"><div class="cap">Orchestration agent</div><div class="svc">Claude Sonnet 4 on Bedrock</div></div>
+            <div class="cell"><div class="cap">Lightweight classifier</div><div class="svc">Claude Haiku 4 on Bedrock</div></div>
+            <div class="cell"><div class="cap">Indic speech</div><div class="svc">Sarvam + AI4Bharat + Polly</div></div>
+
+            <div class="cell"><div class="cap">Knowledge bases (RAG)</div><div class="svc">Bedrock Knowledge Bases</div></div>
+            <div class="cell"><div class="cap">Tool execution</div><div class="svc">Lambda + API Gateway</div></div>
+            <div class="cell"><div class="cap">Voice line (IVR)</div><div class="svc">Amazon Connect + Transcribe</div></div>
+
+            <div class="cell"><div class="cap">Per-farmer memory</div><div class="svc">DynamoDB + OpenSearch</div></div>
+            <div class="cell"><div class="cap">Sensor + image data</div><div class="svc">S3 + AWS IoT Core</div></div>
+            <div class="cell"><div class="cap">Indic fine-tune</div><div class="svc">SageMaker + Bedrock custom</div></div>
+
+            <div class="cell"><div class="cap">Vision (leaf disease)</div><div class="svc">Claude Sonnet vision</div></div>
+            <div class="cell"><div class="cap">Geo + weather triggers</div><div class="svc">Amazon Location + IMD</div></div>
+            <div class="cell"><div class="cap">Observability + audit</div><div class="svc">CloudWatch + S3 audit log</div></div>
+          </div>
+          <div class="stack-strip">
+            <div class="t">Government tools the agent calls live</div>
+            <div class="pills">
+              <span class="pill">AgriStack</span>
+              <span class="pill">CIBRC</span>
+              <span class="pill">ICAR PoP</span>
+              <span class="pill">IMD</span>
+              <span class="pill">AGMARKNET</span>
+              <span class="pill">KVK overlay</span>
+              <span class="pill">Krishi-DSS</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 3.5mm;">
+          <div class="card">
+            <div class="k">Already in production</div>
+            <div class="v">Claude is the live intent classifier today: 8 tokens, 11 intents, sub 200 ms decision. Real Claude usage, not aspirational.</div>
+          </div>
+          <div class="card">
+            <div class="k">Migration on AWS during the program</div>
+            <div class="v">Move the agent loop from Gemini to Claude Sonnet on Bedrock. Add Bedrock Knowledge Bases for ICAR PoP, CIBRC, 221K KCC transcripts. Lambda for tool execution. Amazon Connect for the toll-free voice line.</div>
+          </div>
+          <div class="card">
+            <div class="k">Survives India scale</div>
+            <div class="v">Under ₹7,000 / month cloud for 50K farmers. Prompt caching on Claude amortises per-query cost on repeat advisories. Bedrock multi-model lets us swap Sonnet and Haiku per task without rewriting the loop.</div>
+          </div>
+          <div class="card" style="background: var(--ink); color: var(--canvas); border-color: var(--ink);">
+            <div style="font-family: var(--font-mono); font-size: 8pt; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(247,244,238,0.55); margin-bottom: 1.5mm;">Safety by architecture</div>
+            <div style="font-size: 10pt; line-height: 1.4; color: rgba(247,244,238,0.92);">CIBRC post-filter is unforgeable. Anthropic's responsible-use posture aligns with the DPDP 2025 audit-trail requirement we already meet.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <div class="footer">Jovara · Tech stack · Claude in production, Bedrock + AWS planned for Rabi 2026 to 2027</div>
+      <div class="page-no">05 / 09</div>
+    </footer>
+  </section>
+
+  <!-- SLIDE 6 | TRACTION -->
+  <section class="slide" id="s6" aria-labelledby="s6-title">
+    <header class="head">
+      <div>
+        <div class="eyebrow">05 &nbsp;·&nbsp; Traction</div>
+        <h1 id="s6-title" class="title">Field-tested with real farmers. Trust scores in, advisories grounded.</h1>
+        <p class="subtitle">12 smallholder farmers in Kharagpur, West Bengal. Sessions conducted in Hindi and Bengali. Numbers below are unfiltered farmer ratings.</p>
+      </div>
+    </header>
+
+    <div class="body">
+      <div class="stats">
+        <div class="stat accent">
+          <div class="num">4.6 / 5</div>
+          <div class="lbl">Trust on memory feature. Highest-rated. Farmers value that the system remembers their farm history.</div>
+          <div class="src">SOURCE · field test n=12</div>
+        </div>
+        <div class="stat">
+          <div class="num">4.7 / 5</div>
+          <div class="lbl">Language accessibility. Validates the voice-first thesis for under-served regional speakers.</div>
+          <div class="src">SOURCE · field test n=12</div>
+        </div>
+        <div class="stat">
+          <div class="num">4.4 / 5</div>
+          <div class="lbl">Trust on disease diagnosis when leaf photo is fused with live soil sensor data.</div>
+          <div class="src">SOURCE · field test n=12</div>
+        </div>
+        <div class="stat warn">
+          <div class="num">4.2 / 5</div>
+          <div class="lbl">Intent-to-use. Honest, not inflated. Where we still have work to do.</div>
+          <div class="src">SOURCE · field test n=12</div>
+        </div>
+      </div>
+
+      <div class="cols-2">
+        <div class="quote">
+          <p>"I was about to buy fertiliser unnecessarily, but the app combined my leaf photo with soil data and told me it was actually fungal stress from humidity, not a nutrient deficiency."</p>
+          <div class="who">Sontu Da · Smallholder farmer · West Bengal · field test 2026</div>
+        </div>
+        <div class="card">
+          <div class="k">Build, infra and pipeline signals</div>
+          <ul class="clean" style="margin-top: 3mm;">
+            <li>FastAPI backend with 272 unit tests passing; agent loop runs end to end on Claude + Gemini today.</li>
+            <li>Spike hardware: ESP32 + solar, BOM validated under ₹800, deployed with anchor farmers.</li>
+            <li>28 extension-officer dashboard registrations as an early adoption signal.</li>
+            <li>Active institutional conversations for Rabi 2026 to 2027 pilots with state-department and FPO partners.</li>
+            <li>Founder team are repeat national hackathon finalists (NSCIF 2026, Hacksagon, Ai_Volution, AMD Slingshot).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <div class="footer">Jovara · Traction · Field evidence on file, NAIGF 2026 evidence pack</div>
+      <div class="page-no">06 / 09</div>
+    </footer>
+  </section>
+
+  <!-- SLIDE 7 | BUSINESS MODEL -->
+  <section class="slide" id="s7" aria-labelledby="s7-title">
+    <header class="head">
+      <div>
+        <div class="eyebrow">06 &nbsp;·&nbsp; Business model</div>
+        <h1 id="s7-title" class="title">D2B2G. The state pays for advisory. The farmer never does.</h1>
+        <p class="subtitle">Farmer-pay does not scale at sub two-hectare holdings. Government already pays for advisory through KCC and KVKs. We become the proactive layer they procure.</p>
+      </div>
+    </header>
+
+    <div class="body">
+      <table class="matrix">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>What changes</th>
+            <th>Who pays</th>
+            <th>Revenue mechanism</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Phase 0 · Today</strong></td>
+            <td>Field validation, evidence pack, accelerator build</td>
+            <td>Founders + accelerator credits</td>
+            <td class="num">Equity-free credits, grant in pipeline</td>
+          </tr>
+          <tr>
+            <td><strong>Phase 1 · 0 to 18 mo</strong></td>
+            <td>50K farmers, 3 states, Rabi 2026 to 2027 + Kharif 2027</td>
+            <td>Grant funders + state co-fund</td>
+            <td class="num">Grant tranches, milestone-linked</td>
+          </tr>
+          <tr>
+            <td><strong>Phase 2 · 18 mo onward</strong></td>
+            <td>State rate contract, district-level rollout</td>
+            <td>State agriculture department</td>
+            <td class="num">Per-district SaaS, multi-year</td>
+          </tr>
+          <tr>
+            <td><strong>Phase 2b · Hardware</strong></td>
+            <td>Spike at panchayat density</td>
+            <td>AIF (3% interest subvention) + CGTMSE-backed</td>
+            <td class="num">Hardware + recurring telemetry fee</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="cols-2">
+        <div class="card">
+          <div class="k">Why this clears the farmer-pay ceiling</div>
+          <div class="v">Indian D2F agritech has capped at single-digit-crore revenue on tens of millions of dollars raised. Sub two-hectare farmers cannot pay enough to fund the science. The state already pays for the same outcome through KCC and KVK budgets. We replace the reactive line item with a proactive one.</div>
+        </div>
+        <div class="card">
+          <div class="k">Why the state will sign</div>
+          <div class="v">AgriStack now has 9.2 crore Farmer IDs. Bharat-VISTAAR allocated ₹150 crore in Budget 2026 to 2027 for AI on AgriStack. KCC is publicly committed to a chatbot + DSS revamp. The infrastructure is built. Whoever ships the first proactive, voice-first, multi-crop layer on top of it wins the rate contracts. We are that layer.</div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <div class="footer">Jovara · Business model · D2B2G via state rate contracts</div>
+      <div class="page-no">07 / 09</div>
+    </footer>
+  </section>
+
+  <!-- SLIDE 8 | TEAM + FUNDRAISING -->
+  <section class="slide" id="s8" aria-labelledby="s8-title">
+    <header class="head">
+      <div>
+        <div class="eyebrow">07 &nbsp;·&nbsp; Team &amp; fundraising</div>
+        <h1 id="s8-title" class="title">Three co-founders from IIT Kharagpur. Bootstrapped. Coachable.</h1>
+        <p class="subtitle">All three ship, all three sit with farmers. No middle layer between us and the field.</p>
+      </div>
+    </header>
+
+    <div class="body">
+      <div class="founders">
+        <div class="founder">
+          <div class="k">Co-founder</div>
+          <h3>Animesh Raj</h3>
+          <div class="role">AI, safety, field testing, impact</div>
+          <ul>
+            <li>Owns the AI architecture: intent classifier, agent loop, and CIBRC dual-gate safety filter.</li>
+            <li>Ran the 12-farmer field test; owns the impact narrative and evidence pack.</li>
+            <li>Shared infra and data pipeline ownership with Devansh.</li>
+          </ul>
+        </div>
+        <div class="founder">
+          <div class="k">Co-founder</div>
+          <h3>Devansh Gupta</h3>
+          <div class="role">Backend, hardware, product, app</div>
+          <ul>
+            <li>Owns the backend systems and the Spike sensor hardware.</li>
+            <li>Owns the app UX, IVR design, and React Native codebase.</li>
+            <li>Shared infra and deployment ownership with Animesh.</li>
+          </ul>
+        </div>
+        <div class="founder">
+          <div class="k">Co-founder</div>
+          <h3>Nishant Kumar</h3>
+          <div class="role">Finance, strategy, GTM, partnerships</div>
+          <ul>
+            <li>Owns unit economics, cloud cost modelling, and the Phase 1 to Phase 2 capital stack and grant pipeline.</li>
+            <li>Drives GTM: FPO and state-department conversations, AIF and CGTMSE procurement playbook, path to rate contract.</li>
+            <li>Handles investor relations, accelerator applications, and the grant funnel (BMGF, WEF, Omnivore).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card" style="background: var(--ink); color: var(--canvas); border-color: var(--ink); padding: 4mm 6mm;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; align-items: center;">
+          <div>
+            <div style="font-family: var(--font-mono); font-size: 8pt; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(247,244,238,0.55); margin-bottom: 1.5mm;">Fundraising status</div>
+            <div style="font-size: 13pt; font-weight: 600; line-height: 1.3; color: var(--canvas);">Pre-incorp. Bootstrapped. In conversation with grant funders for Phase 1.</div>
+          </div>
+          <div>
+            <div style="font-family: var(--font-mono); font-size: 8pt; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(247,244,238,0.55); margin-bottom: 1.5mm;">Immediate ask</div>
+            <div style="font-size: 10pt; line-height: 1.4; color: rgba(247,244,238,0.92);">
+              Anthropic + AWS equity-free credits to migrate the production agent loop to Claude Sonnet on Bedrock and run the Rabi 2026 to 2027 pilot end to end on AWS. Not currently raising equity.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <div class="footer">Jovara · Team &amp; fundraising · hello@jovara.in</div>
+      <div class="page-no">08 / 09</div>
+    </footer>
+  </section>
+
+  <!-- SLIDE 9 | ASK + CONTACT -->
+  <section class="slide dark" id="s9" aria-labelledby="s9-title">
+    <header class="head">
+      <div>
+        <div class="eyebrow">08 &nbsp;·&nbsp; Why this program</div>
+        <h1 id="s9-title" class="title" style="color: var(--canvas);">Voice-first proactive advisory at sub two-hectare scale is the agentic-AI thesis this accelerator funds.</h1>
+        <p class="subtitle" style="color: rgba(247,244,238,0.72);">We are not a chatbot wrapper, not a one-pest alerter, not a marketplace. We are a tool-using agent on Indian public infrastructure, with enforced safety, that calls the farmer first.</p>
+      </div>
+    </header>
+
+    <div class="body">
+      <div class="ask-list">
+        <div class="item">
+          <div class="k">Claude credits</div>
+          <div class="v">Migrate the agent loop from Gemini to Claude Sonnet on Bedrock. Use Haiku for the high-volume classifier and prompt caching for repeat advisories.</div>
+        </div>
+        <div class="item">
+          <div class="k">AWS credits</div>
+          <div class="v">Run the full Rabi 2026 to 2027 pilot end to end on AWS: Bedrock, Lambda, Connect, DynamoDB, S3, SageMaker, CloudWatch.</div>
+        </div>
+        <div class="item">
+          <div class="k">Anthropic engineering</div>
+          <div class="v">Review the multi-layer grounding and the CIBRC dual-gate filter. Help us harden tool-use evals for an Indic, voice-first agent.</div>
+        </div>
+        <div class="item">
+          <div class="k">AWS Solution Architect</div>
+          <div class="v">Bedrock + Connect + IVR + IoT Core integration; VPC and audit-trail design for state procurement and DPDP 2025.</div>
+        </div>
+        <div class="item">
+          <div class="k">GTM warm intros</div>
+          <div class="v">One or two state agriculture departments and one foundation funder aligned with smallholder, agri-AI work.</div>
+        </div>
+        <div class="item">
+          <div class="k">Demo Day</div>
+          <div class="v">A live, in-language voice call to a real farmer, in front of investors, in September 2026. That is the proof we are building toward.</div>
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; align-items: end; padding-top: 1mm;">
+        <div style="font-family: var(--font-dev); font-size: 13pt; line-height: 1.3; color: rgba(247,244,238,0.92); max-width: 130mm;">
+          तूफ़ान से पहले फ़ोन करने वाला कृषि सलाहकार।
+        </div>
+        <div style="text-align: right;">
+          <div style="font-family: var(--font-mono); font-size: 8pt; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(247,244,238,0.55); margin-bottom: 1.5mm;">Contact</div>
+          <div style="font-size: 11pt; color: var(--canvas); line-height: 1.5;">
+            hello@jovara.in &nbsp;·&nbsp; gov@jovara.in &nbsp;·&nbsp; jovara.in &nbsp;·&nbsp; @jovara_agritech
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <div class="footer" style="color: rgba(247,244,238,0.55);">Jovara. The agronomist that calls before the storm.</div>
+      <div class="page-no" style="color: rgba(247,244,238,0.55);">09 / 09</div>
+    </footer>
+  </section>
+
+</main>
+<script src="deck.js" defer></script>
+</body>
+</html>

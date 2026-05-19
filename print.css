@@ -1,0 +1,33 @@
+/* Print rules. Load after styles.css. */
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+
+@media print {
+  html, body {
+    background: #ffffff;
+  }
+  body::before { display: none; }
+
+  main.deck {
+    gap: 0;
+    padding: 0;
+  }
+
+  .slide {
+    box-shadow: none;
+    page-break-after: always;
+    break-after: page;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    margin: 0;
+  }
+
+  .slide:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  a { color: inherit; text-decoration: none; }
+}
